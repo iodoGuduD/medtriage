@@ -1,0 +1,10 @@
+{
+  "name": "MedTriage AI - Clinical Triage System",
+  "description": "An intelligent medical triage interface based on the Manchester Protocol, using Gemini AI to categorize patient emergencies and suggest clinical pathways.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
